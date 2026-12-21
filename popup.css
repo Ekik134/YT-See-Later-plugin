@@ -1,0 +1,201 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  color: #222;
+  background: #f7f7f8;
+}
+
+.container {
+  width: 320px;
+  max-height: 560px;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.container[hidden] { display: none; }
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #cfcfd4;
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+  transition: background .15s;
+}
+
+button:hover { background: #f0f0f2; }
+
+button.primary {
+  background: #e62117;
+  color: #fff;
+  border-color: #e62117;
+  font-weight: 600;
+}
+
+button.primary:hover { background: #c81c13; }
+
+button.back {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-size: 12px;
+  color: #666;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 7px 8px;
+  border: 1px solid #cfcfd4;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #e62117;
+}
+
+.status {
+  margin: 0;
+  min-height: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.status.ok { color: #2a9d4a; }
+.status.err { color: #c0392b; }
+
+.saved-info {
+  font-size: 12px;
+  color: #666;
+  text-align: right;
+}
+
+/* ---------- Шапка списка ---------- */
+
+.list-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.list-header h1 {
+  margin: 0;
+  font-size: 16px;
+  flex: 1;
+}
+
+button.clear {
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #c0392b;
+  border-color: #e0b4ae;
+}
+
+button.clear:hover {
+  background: #fdecea;
+}
+
+/* ---------- Карточка ---------- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #e4e4e8;
+  border-radius: 8px;
+  transition: border-color .15s, box-shadow .15s;
+}
+
+.card:hover {
+  border-color: #e62117;
+  box-shadow: 0 3px 10px rgba(0,0,0,.07);
+}
+
+.card-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #111;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-note {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.card-meta {
+  font-size: 11px;
+  color: #888;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-url {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+button.delete {
+  padding: 4px 8px;
+  font-size: 11px;
+  color: #c0392b;
+  border-color: #e0b4ae;
+  flex-shrink: 0;
+}
+
+button.delete:hover {
+  background: #fdecea;
+}
+
+.empty {
+  padding: 24px 12px;
+  text-align: center;
+  color: #777;
+  background: #fff;
+  border: 1px dashed #d4d4d8;
+  border-radius: 8px;
+}

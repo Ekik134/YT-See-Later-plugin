@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Смотреть позже</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- ЭКРАН 1: форма добавления -->
+  <div id="formScreen" class="container">
+    <h1>Смотреть позже</h1>
+
+    <button id="pullBtn">Добавить видео</button>
+
+    <div class="field">
+      <label>Ссылка</label>
+      <input id="url" type="text" placeholder="https://www.youtube.com/watch?v=...">
+    </div>
+
+    <div class="field">
+      <label>Название</label>
+      <input id="title" type="text" placeholder="Название видео">
+    </div>
+
+    <div class="field">
+      <label>Заметка</label>
+      <textarea id="note" rows="3" placeholder="Почему хотите посмотреть..."></textarea>
+    </div>
+
+    <button id="saveBtn" class="primary">Сохранить в список</button>
+
+    <p id="status" class="status"></p>
+
+    <div class="saved-info">
+      <span id="count">В списке: 0</span>
+    </div>
+
+    <button id="openListBtn">Смотреть список</button>
+  </div>
+
+  <!-- ЭКРАН 2: список карточек -->
+  <div id="listScreen" class="container" hidden>
+    <div class="list-header">
+      <button id="backBtn" class="back">← Назад</button>
+      <h1>Список</h1>
+      <button id="clearBtn" class="clear">Очистить список</button>
+    </div>
+
+    <div id="empty" class="empty" hidden>
+      Пока пусто. Сохраните видео с YouTube.
+    </div>
+
+    <div id="cards" class="cards"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
